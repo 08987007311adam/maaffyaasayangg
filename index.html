@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorryy My Lovee</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Pacifico&family=Quicksand:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="halaman" id="layarMaaf">
+    <h1 class="judul">sorryy my lovee</h1>
+    <div class="pilihan">
+      <button type="button" id="btnYes" class="tombol tombol-yes">yes</button>
+      <button type="button" id="btnNo" class="tombol tombol-no">no</button>
+    </div>
+  </main>
+
+  <main class="halaman" id="layarSurat" hidden>
+    <h1 class="judul">thank u sayaangg</h1>
+    <p class="keterangan" id="petunjuk">ada surat buat kamuu, pencet amplopnya yaa</p>
+
+    <button type="button" id="amplop" class="amplop" aria-label="Buka surat">
+      <span class="amplop-belakang"></span>
+      <span class="amplop-kertas"><i></i><i></i><i></i></span>
+      <span class="amplop-depan"></span>
+      <span class="amplop-tutup"></span>
+      <span class="amplop-segel">♥</span>
+    </button>
+
+    <button type="button" id="btnNext" class="tombol tombol-yes tombol-next" hidden>next →</button>
+  </main>
+
+  <div class="lapisan" id="lapisan" hidden>
+    <article class="kertas" role="dialog" aria-modal="true" aria-labelledby="salam">
+      <button type="button" class="tutup" id="btnTutup" aria-label="Tutup surat">✕</button>
+      <div class="kertas-isi" id="kertasIsi">
+        <h2 id="salam"></h2>
+        <div id="paragraf"></div>
+        <p class="ttd" id="ttd"></p>
+      </div>
+    </article>
+  </div>
+
+  <main class="halaman" id="layarWa" hidden>
+    <h1 class="judul">satu lagi sayaangg</h1>
+    <p class="keterangan">pencet logonya, terus chat aku yaa</p>
+
+    <a id="linkWa" class="wa" href="https://wa.me/628987007311" target="_blank" rel="noopener" aria-label="Chat lewat WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      <span class="wa-cadangan">WhatsApp</span>
+    </a>
+
+    <div class="nomor">
+      <span id="teksNomor">08987007311</span>
+      <button type="button" id="btnSalin" class="tombol-kecil">salin</button>
+    </div>
+
+    <button type="button" id="btnUlang" class="ulang">↺ ulang dari awal</button>
+  </main>
+
+  <!-- Pemutar lagu, muncul setelah sentuhan pertama -->
+  <button type="button" id="btnMusik" class="btn-musik" hidden>♪</button>
+  <aside id="kotakLagu" class="kotak-lagu" hidden></aside>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/brands.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/fontawesome.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/hati.js"></script>
+  <script src="js/musik.js"></script>
+  <script src="js/index.js"></script>
+  <script src="js/surat.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>
